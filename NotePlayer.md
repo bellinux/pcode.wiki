@@ -174,7 +174,7 @@ You can also play notes by frequency:
 
 ```python
 
-player.play(440) // Play middle A
+player.play(440) # Play middle A
 
 ```
 

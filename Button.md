@@ -154,7 +154,7 @@ To handle button press and release events, use the `onPressed` and `onRelease` m
 ```python
 button.onPressed(lambda: print("Button pressed again"))
 button.onRelease(lambda: print("Button released again"))
-
+```
 
 ### Removing the Button
 To remove the button from the document, use the `remove` method.

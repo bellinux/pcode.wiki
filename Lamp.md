@@ -10,7 +10,7 @@ The Lamp class is a JavaScript utility designed to create a customizable lamp-li
 To use the `Lamp`, you need to include it in your project:
 
 ```javascript
-import Lamp from './path/to/lamp.js';
+import Lamp from './js/lamp.js';
 ```
 
 ### Creating a Lamp

@@ -32,4 +32,30 @@ Protobject.onReceived((data) => {
 
 ## Python
 
-to do
+### Import the API
+
+```python
+from protobject import Protobject
+```
+
+### Sending a Message
+
+To send a message, use the `send` method followed by the `to` method to specify the target device (script).
+
+```python
+data = {"key": "value"}
+Protobject.send(data).to("targetScript.js")
+```
+
+
+### Receiving a Message
+
+To handle incoming messages, use the onReceived method to define a callback function that will be executed when a message is received.
+
+```python
+def handle_message(data):
+    print("Message received:", data.key)
+
+Protobject.onReceived(handle_message)
+
+```

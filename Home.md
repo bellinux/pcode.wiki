@@ -1,6 +1,6 @@
 # Protobject Code
 
--[Getting Started](https://github.com/bellinux/pcode/wiki/#getting-started)
+- [Getting Started](#getting-started)
 
 Welcome to the documentation for [**Protobject Code**](https://app.protobject.com/code), a web application designed to build physical, distributed and advanced interactive systems. Protobject Code allows you to use both JavaScript and Python to program your applications, enabling flexibility and power in creating interactive components. These components can be programmed across different devices, facilitating complex and distributed system development.
 

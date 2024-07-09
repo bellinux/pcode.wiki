@@ -1,11 +1,98 @@
+The LightSensor component provides functionality to monitor brightness levels using a camera. It supports setting exposure levels and provides real-time brightness data through a callback function.
 
 - [JavaScript](#javascript)
 - [Python](#python)
 
 ## JavaScript
 
-to do
+### Import the Component
+To use the LightSensor component, you need to include it in your project:
+
+´´´javascript
+import LightSensor from './js/lightSensor.js';
+```
+
+### Starting the LightSensor
+To start monitoring brightness using the camera:
+
+```javascript
+LightSensor.start(200); // Starts with a refresh frequency of 200 milliseconds
+```
+You can optionally specify the refresh frequency in milliseconds.
+
+
+### Setting Exposure
+Adjust the exposure of the camera to enhance or reduce brightness detection:
+
+```javascript
+LightSensor.setExposure(50); // Sets exposure to 50% (if supported)
+```
+
+### Handling Brightness Data
+To handle the brightness data, set a callback function using the onData method. This callback function will be called with the brightness value whenever it changes:
+
+```javascript
+LightSensor.onData((brightness) => {
+    console.log(`Current brightness: ${brightness}`);
+});
+```
+
+### Stopping the LightSensor
+To stop monitoring and release camera resources:
+
+```javascript
+LightSensor.stop();
+```
+
+
+
+
+
+
+
+
+
 
 ## Python
 
-to do
+### Import the Component
+To use the LightSensor component, you need to include it in your project:
+
+´´´python
+from lightSensor import LightSensor
+
+```
+
+### Starting the LightSensor
+To start monitoring brightness using the camera:
+
+```python
+LightSensor.start(200) # Starts with a refresh frequency of 200 milliseconds
+```
+You can optionally specify the refresh frequency in milliseconds.
+
+
+### Setting Exposure
+Adjust the exposure of the camera to enhance or reduce brightness detection:
+
+```python
+LightSensor.setExposure(50)  # Sets exposure to 50% (if supported)
+```
+
+### Handling Brightness Data
+To handle the brightness data, set a callback function using the onData method. This callback function will be called with the brightness value whenever it changes:
+
+```python
+def handle_brightness(brightness):
+    print(f"Current brightness: {brightness}")
+
+LightSensor.onData(handle_brightness)
+
+```
+
+### Stopping the LightSensor
+To stop monitoring and release camera resources:
+
+```python
+LightSensor.stop()
+```

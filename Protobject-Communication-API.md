@@ -30,6 +30,8 @@ Protobject.onReceived((data) => {
 });
 ```
 
+---
+
 ## Python
 
 ### Import the API

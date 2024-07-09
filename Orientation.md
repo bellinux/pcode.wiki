@@ -1,11 +1,75 @@
+The Orientation component provides a simple interface for accessing and handling orientation data from a device's sensors. It allows setting a callback function to handle accelerometer data.
 
 - [JavaScript](#javascript)
 - [Python](#python)
 
 ## JavaScript
 
-to do
+### Import the Component
+
+To use the Acceleration object, you need to include it in your project:
+
+```javascript
+import Acceleration from './js/acceleration.js';
+```
+
+### Starting the Accelerometer
+To start receiving accelerometer data, call the start method. 
+
+```javascript
+Acceleration.start();
+```
+
+### Handling Accelerometer Data
+To handle the accelerometer data, set a callback function using the onData method. This callback function will be called with the accelerometer data whenever it changes.
+
+```javascript
+
+Acceleration.onData((data) => {
+    console.log(`Acceleration X: ${data.x}`);
+    console.log(`Acceleration Y: ${data.y}`);
+    console.log(`Acceleration Z: ${data.z}`);
+});
+
+```
+
+
+
+
+
+
+
+
+
+
 
 ## Python
 
-to do
+### Import the Component
+
+To use the Acceleration object, you need to include it in your project:
+
+```python
+from acceleration import Acceleration
+```
+
+### Starting the Accelerometer
+To start receiving accelerometer data, call the start method. 
+
+```python
+Acceleration.start()
+```
+
+### Handling Accelerometer Data
+To handle the accelerometer data, set a callback function using the onData method. This callback function will be called with the accelerometer data whenever it changes.
+
+```python
+
+def handle_data(data):
+    print(f"Acceleration X: {data['x']}")
+    print(f"Acceleration Y: {data['y']}")
+    print(f"Acceleration Z: {data['z']}")
+
+Acceleration.onData(handle_data)
+
+```

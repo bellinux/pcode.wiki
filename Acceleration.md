@@ -1,4 +1,4 @@
-The Acceleration component provides a simple interface for accessing and handling accelerometer data from a device's sensors. It allows setting a callback function to handle accelerometer data.
+The `Acceleration` component provides a simple interface for accessing and handling accelerometer data from a device's sensors. It allows setting a callback function to handle accelerometer data.
 
 - [JavaScript](#javascript)
 - [Python](#python)
@@ -7,21 +7,21 @@ The Acceleration component provides a simple interface for accessing and handlin
 
 ### Import the Component
 
-To use the Acceleration object, you need to include it in your project:
+To use the `Acceleration` component, you need to include it in your project:
 
 ```javascript
 import Acceleration from './js/acceleration.js';
 ```
 
-### Starting the Accelerometer
-To start receiving accelerometer data, call the start method. 
+### Starting the Acceleration component
+To start receiving accelerometer data, call the `start` method. 
 
 ```javascript
 Acceleration.start();
 ```
 
-### Handling Accelerometer Data
-To handle the accelerometer data, set a callback function using the onData method. This callback function will be called with the accelerometer data whenever it changes.
+### Handling Acceleration Data
+To handle the accelerometer data, set a callback function using the `onData` method. This callback function will be called with the acceleration data whenever it changes.
 
 ```javascript
 
@@ -47,21 +47,21 @@ Acceleration.onData((data) => {
 
 ### Import the Component
 
-To use the Acceleration object, you need to include it in your project:
+To use the `Acceleration` component, you need to include it in your project:
 
 ```python
 from acceleration import Acceleration
 ```
 
-### Starting the Accelerometer
-To start receiving accelerometer data, call the start method. 
+### Starting the Acceleration component
+To start receiving accelerometer data, call the `start` method. 
 
 ```python
 Acceleration.start()
 ```
 
-### Handling Accelerometer Data
-To handle the accelerometer data, set a callback function using the onData method. This callback function will be called with the accelerometer data whenever it changes.
+### Handling Acceleration Data
+To handle the accelerometer data, set a callback function using the `onData` method. This callback function will be called with the acceleration data whenever it changes.
 
 ```python
 

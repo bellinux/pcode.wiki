@@ -59,7 +59,7 @@ Haptic.start()
 To vibrate the device with a custom vibration pattern:
 
 ```python
-// Vibrate with a pattern of 200ms on, 100ms off, 200ms on
+# Vibrate with a pattern of 200ms on, 100ms off, 200ms on
 Haptic.vibrate([200, 100, 200])
 
 ```

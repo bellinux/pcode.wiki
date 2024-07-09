@@ -14,14 +14,14 @@ import Inclination from './js/inclination.js';
 ```
 
 ### Starting the Inclination component
-To start receiving inclination data, call the start method. 
+To start receiving inclination data, call the `start` method. 
 
 ```javascript
 Inclination.start();
 ```
 
 ### Handling Inclination Data
-To handle the inclination data, set a callback function using the onData method. This callback function will be called with the inclination data whenever it changes.
+To handle the inclination data, set a callback function using the `onData` method. This callback function will be called with the inclination data whenever it changes.
 
 ```javascript
 
@@ -54,14 +54,14 @@ from inclination import Inclination
 ```
 
 ### Starting the Inclination component
-To start receiving inclination data, call the start method. 
+To start receiving inclination data, call the `start` method. 
 
 ```python
 Inclination.start()
 ```
 
 ### Handling Inclination Data
-To handle the inclination data, set a callback function using the onData method. This callback function will be called with the inclination data whenever it changes.
+To handle the inclination data, set a callback function using the `onData` method. This callback function will be called with the inclination data whenever it changes.
 
 ```python
 

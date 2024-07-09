@@ -5,8 +5,130 @@ The Lamp class is a JavaScript utility designed to create a customizable lamp-li
 
 ## JavaScript
 
-to do
+### Import the Component
+
+To use the `Lamp`, you need to include it in your project:
+
+```javascript
+import Lamp from './path/to/lamp.js';
+```
+
+### Creating a Lamp
+ 
+To create a lamp, instantiate the `Lamp` class with an optional style object.
+
+```javascript
+
+const lamp = new Lamp({
+    width: '200px',
+    height: '200px',
+    top: '50px',
+    left: '50px',
+});
+
+
+```
+
+
+### Setting Lamp Color
+To set the color of the lamp, use the `setColor` method. You can pass either a string representing the color or an object with `r`, `g`, and `b` properties.
+
+```javascript
+// Using a color string
+lamp.setColor('red');
+
+// Using an RGB object
+lamp.setColor({ r: 255, g: 0, b: 0 });
+
+```
+
+### Customizing Lamp Style
+To customize the style of the lamp, use the `setStyle` method. Pass an object with the desired CSS properties.
+
+```javascript
+
+lamp.setStyle({
+    borderRadius: '50%',
+    boxShadow: '0 0 10px rgba(0, 0, 0, 0.5)'
+});
+```
+
+### Removing the Lamp
+To remove the lamp, use the `remove` method.
+
+```javascript
+lamp.remove();
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Python
 
-to do
+### Import the Component
+
+To use the `Lamp`, you need to include it in your project:
+
+```python
+from lamp import Lamp
+```
+
+### Creating a Lamp
+ 
+To create a lamp, instantiate the `Lamp` class with an optional style object.
+
+```python
+
+config = {
+    "width": "200px",
+    "height": "200px",
+    "top": "50px",
+    "left": "50px",
+    "backgroundImage": 'url("path/to/your/image.svg")'
+}
+
+lamp = Lamp(config)
+
+```
+
+
+### Setting Lamp Color
+To set the color of the lamp, use the `setColor` method. You can pass either a string representing the color or an object with `r`, `g`, and `b` properties.
+
+```python
+# Using a color string
+lamp.setColor("red")
+
+# Using an RGB dictionary
+lamp.setColor({"r": 255, "g": 0, "b": 0})
+
+```
+
+### Customizing Lamp Style
+To customize the style of the lamp, use the `setStyle` method. Pass an object with the desired CSS properties.
+
+```python
+
+lamp.setStyle({
+    "borderRadius": "50%",
+    "boxShadow": "0 0 10px rgba(0, 0, 0, 0.5)"
+})
+
+```
+
+### Removing the Lamp
+To remove the lamp, use the `remove` method.
+
+```python
+lamp.remove()
+```

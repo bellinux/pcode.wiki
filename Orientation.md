@@ -1,4 +1,4 @@
-The Orientation component provides a simple interface for accessing and handling orientation data from a device's sensors. It allows setting a callback function to handle accelerometer data.
+The Orientation component provides a simple interface for accessing and handling orientation data from a device's sensors. It allows setting a callback function to handle orientation data.
 
 - [JavaScript](#javascript)
 - [Python](#python)
@@ -7,28 +7,27 @@ The Orientation component provides a simple interface for accessing and handling
 
 ### Import the Component
 
-To use the Acceleration object, you need to include it in your project:
+To use the Orientation object, you need to include it in your project:
 
 ```javascript
-import Acceleration from './js/acceleration.js';
+import Orientation from './js/orientation.js';
 ```
 
-### Starting the Accelerometer
-To start receiving accelerometer data, call the start method. 
+### Starting the Orientation component
+To start receiving orientation data, call the start method. 
 
 ```javascript
-Acceleration.start();
+Orientation.start();
 ```
 
-### Handling Accelerometer Data
-To handle the accelerometer data, set a callback function using the onData method. This callback function will be called with the accelerometer data whenever it changes.
+### Handling Orientation Data
+To handle the orientation data, set a callback function using the `onData` method. This callback function will be called with the orientation data whenever it changes.
 
 ```javascript
 
-Acceleration.onData((data) => {
-    console.log(`Acceleration X: ${data.x}`);
-    console.log(`Acceleration Y: ${data.y}`);
-    console.log(`Acceleration Z: ${data.z}`);
+Orientation.onData((data) => {
+    console.log(`Horizontal: ${data.orizontal}`);
+    console.log(`Vertical: ${data.vertical}`);
 });
 
 ```
@@ -47,29 +46,28 @@ Acceleration.onData((data) => {
 
 ### Import the Component
 
-To use the Acceleration object, you need to include it in your project:
+To use the Orientation component, you need to include it in your project:
 
 ```python
-from acceleration import Acceleration
+from orientation import Orientation
 ```
 
-### Starting the Accelerometer
-To start receiving accelerometer data, call the start method. 
+### Starting the Orientation component
+To start receiving orientation data, call the start method. 
 
 ```python
-Acceleration.start()
+Orientation.start()
 ```
 
-### Handling Accelerometer Data
-To handle the accelerometer data, set a callback function using the onData method. This callback function will be called with the accelerometer data whenever it changes.
+### Handling Orientation Data
+To handle the orientation data, set a callback function using the `onData` method. This callback function will be called with the orientation data whenever it changes.
 
 ```python
 
 def handle_data(data):
-    print(f"Acceleration X: {data['x']}")
-    print(f"Acceleration Y: {data['y']}")
-    print(f"Acceleration Z: {data['z']}")
+    print(f"Acceleration X: {data['vertical']}")
+    print(f"Acceleration Y: {data['horizontal']}")
 
-Acceleration.onData(handle_data)
+Orientation.onData(handle_data)
 
 ```

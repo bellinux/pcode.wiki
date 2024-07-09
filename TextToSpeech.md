@@ -77,7 +77,7 @@ TextToSpeech.play("en", "Hello, world!");
 To use the TextToSpeech object, include it in your project:
 
 ```python
-from texttospeech import TextToSpeech
+from textToSpeech import TextToSpeech
 ```
 
 ### Initializing Voices

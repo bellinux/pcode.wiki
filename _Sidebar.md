@@ -9,7 +9,7 @@
 - [Acceleration](Acceleration)
 - [Inclination](Inclination)
 - [Camera Movement](CameraMovement)
-- [Noise Detection](NoiseDetection)
+- [Noise Sensor](NoiseSensor)
 - [Sound Player](SoundPlayer)
 - [Switch](Switch)
 - [Knob](Knob)

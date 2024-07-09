@@ -4,4 +4,22 @@
 
 ## Components
 
-* [Button](Button)
+- [Button](Button)
+- [Lamp](Lamp)
+- [Acceleration](Acceleration)
+- [Inclination](Inclination)
+- [Camera Movement](CameraMovement)
+- [Noise Detection](NoiseDetection)
+- [Sound Player](SoundPlayer)
+- [Switch](Switch)
+- [Knob](Knob)
+- [Orientation](Orientation)
+- [Presence Sensor](PresenceSensor)
+- [Light Sensor](LightSensor)
+- [Note Player](NotePlayer)
+- [Text To Speech](TextToSpeech)
+- [GPS](GPS)
+- [Voice Recognition](VoiceRecognition)
+- [Arduino](Arduino)
+- [Haptic](Haptic)
+- [Text Input](TextInput)

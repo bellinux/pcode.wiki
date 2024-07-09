@@ -1,6 +1,8 @@
 # Protobject Code
 
+##Summary
 - [Getting Started](#getting-started)
+- [Communication between Devices](#communication-between-devices)
 
 Welcome to the documentation for [**Protobject Code**](https://app.protobject.com/code), a web application designed to build physical, distributed and advanced interactive systems. Protobject Code allows you to use both JavaScript and Python to program your applications, enabling flexibility and power in creating interactive components. These components can be programmed across different devices, facilitating complex and distributed system development.
 

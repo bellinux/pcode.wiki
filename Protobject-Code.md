@@ -1,4 +1,3 @@
-# Protobject Code
 
 ## Summary
 - [Getting Started](#getting-started)

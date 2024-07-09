@@ -43,7 +43,8 @@ Each link will take you to a page with detailed information about the component,
 Create a source file `lamp.js` (JavaScript) with the following code:
 
 ```javascript
-import { Protobject, Lamp } from './utils.js';
+import Protobject from './js/protobject.js'
+import Lamp from './js/lamp.js'
 
 let myLamp = new Lamp();
 
@@ -59,7 +60,8 @@ Protobject.onReceived(function(ev){
 Next, create a source file `switch.py` (Python) with the following code:
 
 ```python
-from utils import Protobject, Switch
+from protobject import Protobject
+from switch import Switch
 
 mySwitch = Switch()
 

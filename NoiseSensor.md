@@ -1,4 +1,4 @@
-The NoiseSensor component provides functionality for noise detection. It captures audio from the microphone, computes the amplitude of the audio signal, and provides callbacks with noise intensity updates.
+The `NoiseSensor` component provides functionality for noise detection. It captures audio from the microphone, computes the amplitude of the audio signal, and provides callbacks with noise intensity updates.
 
 - [JavaScript](#javascript)
 - [Python](#python)

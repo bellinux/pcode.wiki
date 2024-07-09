@@ -58,7 +58,7 @@ LightSensor.stop();
 ### Import the Component
 To use the LightSensor component, you need to include it in your project:
 
-´´´python
+```python
 from lightSensor import LightSensor
 
 ```

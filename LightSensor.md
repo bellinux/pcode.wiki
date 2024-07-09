@@ -8,7 +8,7 @@ The LightSensor component provides functionality to monitor brightness levels us
 ### Import the Component
 To use the LightSensor component, you need to include it in your project:
 
-´´´javascript
+```javascript
 import LightSensor from './js/lightSensor.js';
 ```
 

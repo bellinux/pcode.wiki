@@ -1,4 +1,4 @@
-Button component allow the instantiation of a button on the device interface.
+The `Button` component creates a customizable button element with event listeners for both touch and mouse events. This component allows you to easily create, style, and manage buttons in your applications.
 
 - [JavaScript](#javascript)
 - [Python](#python)

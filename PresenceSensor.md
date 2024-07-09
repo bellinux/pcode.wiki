@@ -59,7 +59,7 @@ from presenceSensor import PresenceSensor
 Initialize the `PresenceSensor` component and set the baseline for presence monitoring.
 
 ```python
-PresenceSensor.setBaselineAndStartMonitoring(200) //200 is the frequency of detection
+PresenceSensor.setBaselineAndStartMonitoring(200) #200 is the frequency of detection
 ```
 
 ### Setting New Baseline

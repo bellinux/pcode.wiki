@@ -25,7 +25,7 @@ Devices can send and receive messages from each other using the [Protobject Comm
 - [Acceleration](Acceleration)
 - [Inclination](Inclination)
 - [Camera Movement](CameraMovement)
-- [Noise Detection](NoiseDetection)
+- [Noise Sensor](NoiseSensor)
 - [Sound Player](SoundPlayer)
 - [Switch](Switch)
 - [Knob](Knob)

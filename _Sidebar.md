@@ -4,4 +4,4 @@
 ---
 ## Components
 
-[Button]
+[Button](Button)

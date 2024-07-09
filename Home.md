@@ -92,7 +92,8 @@ Note that we mixed JavaScript and Python in the same project, but you are free t
 The Python version of `lamp.js`, named `lamp.py`, is as follows:
 
 ```python
-from utils import Protobject, Lamp
+from protobject import Protobject
+from lamp import Lamp
 
 myLamp = Lamp()
 
@@ -109,7 +110,8 @@ The JavaScript version of switch.py, named switch.js, is as follows:
 
 ```javascript
 
-import { Protobject, Switch } from './utils.js'
+import Protobject from './js/protobject.js'
+import Switch from './js/switch.js'
 
 let mySwitch = new Switch()
 

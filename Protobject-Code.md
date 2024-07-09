@@ -1,5 +1,4 @@
 
-## Summary
 - [Getting Started](#getting-started)
 - [Communication between Devices](#communication-between-devices)
 - [Available components](#available-components)

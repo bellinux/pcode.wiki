@@ -44,7 +44,7 @@ To send a message, use the `send` method followed by the `to` method to specify 
 
 ```python
 data = {"key": "value"}
-Protobject.send(data).to("targetScript.js")
+Protobject.send(data).to("targetDevice.py")
 ```
 
 

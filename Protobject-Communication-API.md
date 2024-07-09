@@ -1,4 +1,4 @@
-`Protobject Communication API` is a designed to facilitate communication between different devices. It allows you to send messages to other devices, and handle incoming messages through callbacks.
+*Protobject Communication API* is a designed to facilitate communication between different devices. It allows you to send messages to other devices, and handle incoming messages through callbacks.
 
 - [JavaScript](#javascript)
 - [Python](#python)

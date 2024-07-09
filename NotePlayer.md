@@ -54,6 +54,7 @@ You can also play notes by frequency:
 
 ```
 
+You can also play notes by frequency:
 ```javascript
 
 player.play(440); // Play middle A

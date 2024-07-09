@@ -26,7 +26,7 @@ To handle incoming messages, use the onReceived method to define a callback func
 
 ```javascript
 Protobject.onReceived((data) => {
-    console.log('Message received:', data);
+    console.log('Message received:' + data.key);
 });
 ```
 
@@ -54,7 +54,7 @@ To handle incoming messages, use the onReceived method to define a callback func
 
 ```python
 def handle_message(data):
-    print("Message received:", data.key)
+    print("Message received:" + data.key)
 
 Protobject.onReceived(handle_message)
 

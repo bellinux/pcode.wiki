@@ -18,7 +18,7 @@ To play an audio file from a URL, use the `play` method. Specify the URL and opt
 
 ```javascript
 const player = new SoundPlayer();
-player.play('https://example.com/audio.mp3', true);
+player.play('https://www.w3schools.com/html/horse.mp3', true);
 ```
 
 ### Pausing and Stopping Audio
@@ -69,7 +69,7 @@ To play an audio file from a URL, use the `play` method. Specify the URL and opt
 
 ```python
 player = SoundPlayer()
-player.play('https://example.com/audio.mp3', loop=True)
+player.play('https://www.w3schools.com/html/horse.mp3', loop=True)
 ```
 
 ### Pausing and Stopping Audio

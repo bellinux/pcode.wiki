@@ -65,8 +65,8 @@ To handle the orientation data, set a callback function using the `onData` metho
 ```python
 
 def handle_data(data):
-    print(f"Acceleration X: " + data.vertical)
-    print(f"Acceleration Y: " + data.horizontal)
+    print(f"Horizontal: " + data.horizontal)
+    print(f"Vertical: " + data.vertical)
 
 Orientation.onData(handle_data)
 

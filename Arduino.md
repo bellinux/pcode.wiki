@@ -142,3 +142,29 @@ To set the value of a servo motor connected to pin 5 or 6:
 Arduino.servoWrite({ 'pin': 5, 'value': 500 }) # Sets servo on pin 5 to 500 (see writeMicroseconds)
 # https://www.arduino.cc/reference/en/libraries/servo/writemicroseconds/
 ```
+
+### Usage Example
+```python
+from button import Button
+from arduino import Arduino
+
+Arduino.start()
+
+def handle_data(data):
+    print('Received data:', data.a0) # Displaying data from a0 pin
+
+Arduino.onData(handle_data)
+
+myButton = Button();
+
+def prs(e):
+   Arduino.digitalWrite({ "pin": 13, "value": 1 }); # Sets pin 13 to HIGH
+
+myButton.onPressed(prs)
+
+
+def rls(e):
+   Arduino.digitalWrite({ "pin": 13, "value": 0 }); # Sets pin 13 to LOW
+
+myButton.onRelease(rls)
+```

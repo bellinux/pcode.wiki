@@ -60,6 +60,27 @@ Arduino.servoWrite({ pin: 5, value: 500 }); // Sets servo on pin 5 to 500 (see w
 
 ```
 
+### Usage Example
+
+```javascript
+import Button from './js/button.js';
+import Arduino from './js/arduino.js';
+
+Arduino.start();
+Arduino.onData((data) => {
+    console.log('Received data:', data);
+});
+
+let myButton = new Button();
+
+myButton.onPressed(function(){
+  Arduino.digitalWrite({ pin: 13, value: 1 }); // Sets pin 13 to HIGH
+})
+
+myButton.onRelease(function(){
+  Arduino.digitalWrite({ pin: 13, value: 0 }); // Sets pin 13 to LOW
+})
+```
 
 
 

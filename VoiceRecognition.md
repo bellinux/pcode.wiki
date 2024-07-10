@@ -136,7 +136,7 @@ VoiceRecognition.stop()
 ### Example Usage
 ```python
 
-from voice_recognition import VoiceRecognition
+from voiceRecognition import VoiceRecognition
 
 def handle_recognized_data(transcript):
     print(f"Recognized Speech: {transcript}")

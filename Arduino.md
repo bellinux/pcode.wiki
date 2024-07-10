@@ -51,7 +51,8 @@ Arduino.analogWrite({ pin: 3, value: 128 }); // Sets pin 3 to a PWM value of 128
 To set the value of a servo motor connected to pin 5 or 6:
 
 ```javascript
-Arduino.servoWrite({ pin: 5, value: 90 }); // Sets servo on pin 5 to 90 degrees
+Arduino.servoWrite({ pin: 5, value: 500 }); // Sets servo on pin 5 to 500 (see writeMicroseconds)
+//https://www.arduino.cc/reference/en/libraries/servo/writemicroseconds/
 
 ```
 
@@ -109,5 +110,5 @@ Arduino.analogWrite({ 'pin': 3, 'value': 128 }) # Sets pin 3 to a PWM value of 1
 To set the value of a servo motor connected to pin 5 or 6:
 
 ```python
-Arduino.servoWrite({ 'pin': 5, 'value': 90 }) # Sets servo on pin 5 to 90 degrees
+Arduino.servoWrite({ 'pin': 5, 'value': 500 }) # Sets servo on pin 5 to 500 (see [writeMicroseconds](https://www.arduino.cc/reference/en/libraries/servo/writemicroseconds/))
 ```

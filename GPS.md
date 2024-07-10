@@ -114,8 +114,8 @@ GPS.stop()
 from gps import GPS
 
 def handle_gps_data(data):
-    print(f"Latitude: " + data)
-    print(f"Longitude: " + data)
+    print(f"Latitude: " + data.latitude)
+    print(f"Longitude: " + data.longitude)
 
 GPS.onData(handle_gps_data)
 GPS.start()

@@ -94,7 +94,6 @@ config = {
     "height": "200px",
     "top": "50px",
     "left": "50px",
-    "backgroundImage": 'url("path/to/your/image.svg")'
 }
 
 lamp = Lamp(config)

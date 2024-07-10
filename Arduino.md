@@ -28,7 +28,7 @@ Arduino.onData((data) => {
 });
 
 ```
-
+It receives data from a0, a1, a2 and d7, d8, d9.
 
 ### Sending Commands to Arduino
 You can send various commands to the Arduino to control its pins.
@@ -40,12 +40,16 @@ To set the value of a digital pin:
 Arduino.digitalWrite({ pin: 3, value: 1 }); // Sets pin 3 to HIGH
 ```
 
+Valid pins are 3, 11 and 13.
+
 #### Analog Write
 To set the value of an analog pin:
 
 ```javascript
 Arduino.analogWrite({ pin: 3, value: 128 }); // Sets pin 3 to a PWM value of 128
 ```
+
+Valid pins are 3, 11 and 13.
 
 #### Servo Write
 To set the value of a servo motor connected to pin 5 or 6:
@@ -88,6 +92,7 @@ def handle_data(data):
 Arduino.onData(handle_data)
 
 ```
+It receives data from a0, a1, a2 and d7, d8, d9.
 
 ### Sending Commands to Arduino
 You can send various commands to the Arduino to control its pins.
@@ -98,6 +103,7 @@ To set the value of a digital pin:
 ```python
 Arduino.digitalWrite({ 'pin': 3, 'value': 1 }) # Sets pin 3 to HIGH
 ```
+Valid pins are 3, 11 and 13.
 
 #### Analog Write
 To set the value of an analog pin:
@@ -105,6 +111,8 @@ To set the value of an analog pin:
 ```python
 Arduino.analogWrite({ 'pin': 3, 'value': 128 }) # Sets pin 3 to a PWM value of 128
 ```
+
+Valid pins are 3, 11 and 13.
 
 #### Servo Write
 To set the value of a servo motor connected to pin 5 or 6:

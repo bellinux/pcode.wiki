@@ -10,7 +10,7 @@ The `NoiseSensor` component provides functionality for noise detection. It captu
 To use the `NoiseSensor` object, include it in your project:
 
 ```javascript
-import NoiseSensor from './js/noiseDetection.js';
+import NoiseSensor from './js/noiseSensor.js';
 ```
 
 ### Starting Noise Detection

@@ -20,8 +20,6 @@ To create a button, instantiate the Button class with an options object. You can
 ```javascript
 const button = new Button({
     text: 'Click Me',
-    onPressed: () => console.log('Button pressed'),
-    onRelease: () => console.log('Button released'),
     style: {
         backgroundColor: 'blue',
         color: 'white',
@@ -62,8 +60,8 @@ button.setStyle({
 To handle button press and release events, use the `onPressed` and `onRelease` methods to set the respective callbacks.
 
 ```javascript
-button.onPressed(() => console.log('Button pressed again'));
-button.onRelease(() => console.log('Button released again'));
+button.onPressed(() => console.log('Button pressed'));
+button.onRelease(() => console.log('Button released'));
 ```
 
 ### Removing the Button
@@ -108,8 +106,6 @@ To create a button, instantiate the Button class with an options object. You can
 ```python
 config = {
     "text": "Click Me",
-    "onPressed": lambda: print("Button pressed"),
-    "onRelease": lambda: print("Button released"),
     "style": {
         "backgroundColor": "blue",
         "color": "white",
@@ -153,8 +149,14 @@ button.setStyle({
 To handle button press and release events, use the `onPressed` and `onRelease` methods to set the respective callbacks.
 
 ```python
-button.onPressed(lambda: print("Button pressed again"))
-button.onRelease(lambda: print("Button released again"))
+def on_pres(e):
+  print("Button pressed")
+
+def on_rel(e):
+  print("Button released")
+
+button.onPressed(on_pres)
+button.onRelease(on_rel)
 ```
 
 ### Removing the Button

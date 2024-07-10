@@ -22,7 +22,7 @@ const options = {
     A1: "https://tonejs.github.io/audio/casio/A1.mp3",
     // Add more notes as needed
 };
-
+const player = new NotePlayer(options);
 ```
 
 const player = new NotePlayer(options);

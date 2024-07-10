@@ -120,7 +120,7 @@ TextToSpeech.onTTSEnd(handle_tts_end)
 
 ```python
 
-from texttospeech import TextToSpeech
+from textToSpeech import TextToSpeech
 
 def handle_tts_end():
     print("Speech playback ended.")

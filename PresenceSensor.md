@@ -75,7 +75,7 @@ Register a callback function to handle data when similarity changes.
 ```python
 
 def callback(similarity):
-    print(f"Image similarity: {similarity}")
+    print(f"Image similarity: " + similarity)
 
 PresenceSensor.onData(callback)
 ```

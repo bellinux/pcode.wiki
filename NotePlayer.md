@@ -122,7 +122,7 @@ player.onInstrumentLoaded(() => {
 To use the NotePlayer component, include it in your project:
 
 ```python
-from noteplayer import NotePlayer
+from notePlayer import NotePlayer
 ```
 
 ### Creating a NotePlayer Instance

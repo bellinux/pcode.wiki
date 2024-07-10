@@ -165,9 +165,10 @@ Register a callback function to be called when the knob value changes using the 
 ```python
 
 def value_changed(value):
-    print(f"Knob value changed to: {value}")
+    print(f"Knob value changed to: " + str(value))
 
-knob_instance.onChange(create_proxy(value_changed))
+knob_instance.onChange(value_changed)
+
 
 ```
 

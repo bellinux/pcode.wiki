@@ -32,7 +32,19 @@ Haptic.vibrate([200, 100, 200]);
 ```
 
 
+### Usage Example
+```javascript
 
+import Haptic from './js/haptic.js';
+import Button from './js/button.js';
+
+Haptic.start();
+
+const button = new Button();
+button.onPressed(() => {
+  Haptic.vibrate([200, 100, 200]);
+});
+```
 
 
 

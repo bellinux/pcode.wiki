@@ -12,12 +12,6 @@ To use the TextToSpeech object, include it in your project:
 import TextToSpeech from './js/textToSpeech.js';
 ```
 
-### Initializing Voices
-The speech synthesis is automatically loaded when the script initializes:
-
-```javascript
-TextToSpeech.init();
-```
 
 ### Playing Text-to-Speech
 To convert text to speech and play it:
@@ -80,12 +74,6 @@ To use the TextToSpeech object, include it in your project:
 from textToSpeech import TextToSpeech
 ```
 
-### Initializing Voices
-The speech synthesis is automatically loaded when the script initializes:
-
-```python
-TextToSpeech.init()
-```
 
 ### Playing Text-to-Speech
 To convert text to speech and play it:

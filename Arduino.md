@@ -67,6 +67,7 @@ To use the Arduino component, you need to include it in your project:
 ```python
 
 from arduino import Arduino
+```
 
 ### Starting the Arduino Component
 To start connecting to an Arduino device, call the start method.

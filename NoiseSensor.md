@@ -53,7 +53,7 @@ NoiseSensor.stop();
 To use the `NoiseSensor` object, include it in your project:
 
 ```python
-from noiseDetection import NoiseSensor
+from noiseSensor import NoiseSensor
 ```
 
 ### Starting Noise Detection
@@ -68,7 +68,7 @@ To handle noise data updates, set a callback function using the `onData` method.
 
 ```python
 def handle_noise_data(intensity):
-    print(f"Noise intensity: {intensity}%")
+    print(f"Noise intensity: " + intensity)
 
 NoiseSensor.onData(handle_noise_data)
 ``` 

@@ -58,8 +58,8 @@ To handle motion data, set a callback function using the `onData` method. This c
 
 ```python
 def handle_data(data):
-    print(f"Direction: {data['direction']} degrees")
-    print(f"Magnitude: {data['magnitude']}")
+    print(f"Direction: " + data.direction)
+    print(f"Magnitude: " + data.magnitude)
 
 CameraMovement.onData(handle_data)
 ```

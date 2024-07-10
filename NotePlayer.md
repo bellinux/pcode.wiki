@@ -50,7 +50,6 @@ To play a note:
 ```javascript
 
 player.play("A1"); // Play note A1
-You can also play notes by frequency:
 
 ```
 

@@ -64,6 +64,7 @@ To handle button press and release events, use the `onPressed` and `onRelease` m
 ```javascript
 button.onPressed(() => console.log('Button pressed again'));
 button.onRelease(() => console.log('Button released again'));
+```
 
 ### Removing the Button
 To remove the button from the document, use the `remove` method.

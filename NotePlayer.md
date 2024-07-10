@@ -197,7 +197,7 @@ player.onInstrumentLoaded(handle_instrument_loaded)
 ### Example Usage
 ``` python
 
-from noteplayer import NotePlayer
+from notePlayer import NotePlayer
 
 options = {
     "A1": "https://tonejs.github.io/audio/casio/A1.mp3",

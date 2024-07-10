@@ -82,7 +82,7 @@ To handle data received from the Arduino, set a callback function using the onDa
 ```python
 
 def handle_data(data):
-    print('Received data:', data.a0)
+    print('Received data:', data.a0) # Receiving data from a0 pin
 
 Arduino.onData(handle_data)
 

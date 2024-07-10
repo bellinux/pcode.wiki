@@ -66,9 +66,9 @@ To handle the accelerometer data, set a callback function using the `onData` met
 ```python
 
 def handle_data(data):
-    print(f"Acceleration X: {data['x']}")
-    print(f"Acceleration Y: {data['y']}")
-    print(f"Acceleration Z: {data['z']}")
+    print(f"Acceleration X: " + data.x)
+    print(f"Acceleration Y: " + data.y)
+    print(f"Acceleration Z: " + data.z)
 
 Acceleration.onData(handle_data)
 

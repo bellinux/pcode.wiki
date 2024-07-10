@@ -14,19 +14,13 @@ import VoiceRecognition from './js/voiceRecognition.js';
 
 ```
 
-### Initializing Voice Recognition
-Initialize the voice recognition with a specified language:
-
-```javascript
-VoiceRecognition.init('en-US');
-```
 
 ### Starting Voice Recognition
 To start voice recognition:
 
 ```javascript
 
-VoiceRecognition.start();
+VoiceRecognition.start('en-US');
 ```
 
 ### Handling Recognized Data
@@ -70,8 +64,7 @@ VoiceRecognition.onData((transcript) => {
     console.log(`Recognized Speech: ${transcript}`);
 });
 
-VoiceRecognition.init('en-US');
-VoiceRecognition.start();
+VoiceRecognition.start('en-US');
 ```
 
 ## Python
@@ -84,21 +77,13 @@ from voiceRecognition import VoiceRecognition
 
 ```
 
-### Initializing Voice Recognition
-Initialize the voice recognition with a specified language:
-
-```python
-
-VoiceRecognition.init('en-US')
-
-```
 
 ### Starting Voice Recognition
 To start voice recognition:
 
 ```python
 
-VoiceRecognition.start()
+VoiceRecognition.start('en-US')
 
 ```
 
@@ -142,7 +127,6 @@ def handle_recognized_data(transcript):
     print(f"Recognized Speech: {transcript}")
 
 VoiceRecognition.onData(handle_recognized_data)
-VoiceRecognition.init('en-US')
-VoiceRecognition.start()
+VoiceRecognition.start('en-US')
 
 ```

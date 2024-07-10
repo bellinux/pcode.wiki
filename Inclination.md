@@ -66,9 +66,9 @@ To handle the inclination data, set a callback function using the `onData` metho
 ```python
 
 def handle_data(data):
-    print(f"Inclination X: {data['x']}")
-    print(f"Inclination Y: {data['y']}")
-    print(f"Inclination Z: {data['z']}")
+    print(f"Inclination X: "+ data.x)
+    print(f"Inclination Y: "+ data.y)
+    print(f"Inclination Z: "+ data.z)
 
 Inclination.onData(handle_data)
 

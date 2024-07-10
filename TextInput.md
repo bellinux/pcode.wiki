@@ -130,7 +130,7 @@ text_input.setStyle({
     'backgroundColor': 'lightblue',
     'color': 'darkblue'
 })
-
+```
 
 ### Handling Text Input
 To handle the text input event, set a callback function using the onInput method. This callback function will be called with the text content whenever it changes.

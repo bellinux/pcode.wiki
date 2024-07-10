@@ -75,3 +75,20 @@ To vibrate the device with a custom vibration pattern:
 Haptic.vibrate([200, 100, 200])
 
 ```
+
+### Usage Example
+```python
+
+from haptic import Haptic 
+from button import Button
+
+Haptic.start();
+
+button = Button()
+
+def vibr():
+  Haptic.vibrate([200, 100, 200]);
+
+
+button.onPressed(vibr)
+```

@@ -165,7 +165,7 @@ To play a note:
 ```python
 
 player.play("A1") # Play note A1
-You can also play notes by frequency:
+
 
 
 ```

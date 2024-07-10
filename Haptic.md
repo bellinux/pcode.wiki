@@ -86,9 +86,8 @@ Haptic.start();
 
 button = Button()
 
-def vibr():
-  Haptic.vibrate([200, 100, 200]);
-
+def vibr(e):
+  Haptic.vibrate([200, 100, 200])
 
 button.onPressed(vibr)
 ```

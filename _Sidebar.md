@@ -22,4 +22,4 @@
 - [Voice Recognition](VoiceRecognition)
 - [Arduino](Arduino)
 - [Haptic](Haptic)
-- [Text Input](TextInput)
+- [Text](Text)

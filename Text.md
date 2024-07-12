@@ -1,4 +1,4 @@
-The `Text` component provides a flexible and customizable text input interface. It allows setting various properties like placeholder, default text, editable state, and style. It also supports handling text input events through a callback function.
+The `Text` component provides a flexible and customizable text interface. It allows setting various properties like placeholder, default text, editable state, and style. It also supports handling text input events through a callback function.
 
 - [JavaScript](#javascript)
 - [Python](#python)

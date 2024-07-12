@@ -38,7 +38,7 @@ Devices can send and receive messages from each other using the [Protobject Comm
 - [Voice Recognition](VoiceRecognition)
 - [Arduino](Arduino)
 - [Haptic](Haptic)
-- [Text Input](TextInput)
+- [Text](Text)
 
 Each link will take you to a page with detailed information about the component, including how to use it in your projects.
 

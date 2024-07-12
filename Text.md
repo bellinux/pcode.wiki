@@ -9,7 +9,7 @@ The `Text` component provides a flexible and customizable text interface. It all
 To use the Text component, you need to include it in your project:
 
 ```javascript
-import TextInput from './js/text.js';
+import Text from './js/text.js';
 ```
 
 ### Creating a Text Component

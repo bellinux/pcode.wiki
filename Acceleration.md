@@ -14,10 +14,10 @@ import Acceleration from './js/acceleration.js';
 ```
 
 ### Starting the Acceleration component
-To start receiving accelerometer data, call the `start` method. 
+To start receiving accelerometer data, call the `start` method, with optional frequency in ms. 
 
 ```javascript
-Acceleration.start();
+Acceleration.start(300); //generate events each 300 ms
 ```
 
 ### Handling Acceleration Data
@@ -52,10 +52,10 @@ from acceleration import Acceleration
 ```
 
 ### Starting the Acceleration component
-To start receiving accelerometer data, call the `start` method. 
+To start receiving accelerometer data, call the `start` method, with optional frequency in ms. 
 
 ```python
-Acceleration.start()
+Acceleration.start(300) #generate events each 300 ms
 ```
 
 ### Handling Acceleration Data

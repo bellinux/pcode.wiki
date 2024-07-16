@@ -14,10 +14,10 @@ import CameraMovement from './js/cameraMovement.js';
 ```
 
 ### Starting Camera Movement Detection
-To start detecting camera movements and calculating optical flow, call the `start` method.
+To start detecting camera movements and calculating optical flow, call the `start` method, with optional frequency in ms. 
 
 ```javascript
-CameraMovement.start();
+CameraMovement.start(300); //generate events each 300 ms
 ```
 
 ### Handling Motion Data
@@ -25,8 +25,7 @@ To handle motion data, set a callback function using the `onData` method. This c
 
 ```javascript
 CameraMovement.onData((data) => {
-    console.log(`Direction: ${data.direction} degrees`);
-    console.log(`Magnitude: ${data.magnitude}`);
+    console.log("Direction: " +data.direction + "; Magnitude: "+ data.magnitude);
 });
 ```
 
@@ -47,10 +46,10 @@ from cameraMovement import CameraMovement
 ```
 
 ### Starting Camera Movement Detection
-To start detecting camera movements and calculating optical flow, call the `start` method.
+To start detecting camera movements and calculating optical flow, call the `start` method, with optional frequency in ms. 
 
-```javascript
-CameraMovement.start()
+```python
+CameraMovement.start(300) #generate events each 300 ms
 ```
 
 ### Handling Motion Data
@@ -58,8 +57,7 @@ To handle motion data, set a callback function using the `onData` method. This c
 
 ```python
 def handle_data(data):
-    print(f"Direction: " + data.direction)
-    print(f"Magnitude: " + data.magnitude)
+    print(("Direction: " +str(data.direction) + "; Magnitude: "+ str(data.magnitude)))
 
 CameraMovement.onData(handle_data)
 ```

@@ -74,7 +74,7 @@ Register a callback function to be called when the knob value changes using the 
 ```javascript
 
 knobInstance.onChange((value) => {
-    console.log('Knob value changed to:', value);
+    console.log('Knob value changed to: '+ value);
 });
 ```
 
@@ -165,7 +165,7 @@ Register a callback function to be called when the knob value changes using the 
 ```python
 
 def value_changed(value):
-    print(f"Knob value changed to: " + str(value))
+    print("Knob value changed to: " + str(value))
 
 knob_instance.onChange(value_changed)
 

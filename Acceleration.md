@@ -26,9 +26,7 @@ To handle the accelerometer data, set a callback function using the `onData` met
 ```javascript
 
 Acceleration.onData((data) => {
-    console.log(`Acceleration X: ${data.x}`);
-    console.log(`Acceleration Y: ${data.y}`);
-    console.log(`Acceleration Z: ${data.z}`);
+    console.log(data.x);
 });
 
 ```

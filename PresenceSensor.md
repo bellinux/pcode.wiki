@@ -35,7 +35,7 @@ Register a callback function to handle data when similarity changes.
 ```javascript
 
 PresenceSensor.onData((similarity) => {
-  console.log("Image similarity:", similarity);
+  console.log("Image similarity:" + similarity);
 });
 ```
 
@@ -75,7 +75,7 @@ Register a callback function to handle data when similarity changes.
 ```python
 
 def callback(similarity):
-    print(f"Image similarity: " + similarity)
+    print("Image similarity: " + str(similarity))
 
 PresenceSensor.onData(callback)
 ```

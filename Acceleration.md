@@ -26,7 +26,7 @@ To handle the accelerometer data, set a callback function using the `onData` met
 ```javascript
 
 Acceleration.onData((data) => {
-    console.log(data);
+    console.log("X: " + data.x + "; Y: " + data.y + "; Z: " + data.z);
 });
 
 ```
@@ -64,9 +64,7 @@ To handle the accelerometer data, set a callback function using the `onData` met
 ```python
 
 def handle_data(data):
-    print(f"Acceleration X: " + data.x)
-    print(f"Acceleration Y: " + data.y)
-    print(f"Acceleration Z: " + data.z)
+    print("X: " + str(data.x) + "; Y: " + str(data.y) + "; Z: " + str(data.z))
 
 Acceleration.onData(handle_data)
 

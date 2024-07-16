@@ -33,7 +33,7 @@ To handle the brightness data, set a callback function using the onData method. 
 
 ```javascript
 LightSensor.onData((brightness) => {
-    console.log(`Current brightness: ${brightness}`);
+    console.log("brightness: " + brightness);
 });
 ```
 
@@ -84,7 +84,7 @@ To handle the brightness data, set a callback function using the onData method. 
 
 ```python
 def handle_brightness(brightness):
-    print(f"Current brightness: {brightness}")
+    print("brightness: "+ str(brightness))
 
 LightSensor.onData(handle_brightness)
 

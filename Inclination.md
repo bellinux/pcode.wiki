@@ -14,10 +14,10 @@ import Inclination from './js/inclination.js';
 ```
 
 ### Starting the Inclination component
-To start receiving inclination data, call the `start` method. 
+To start receiving inclination data, call the `start` method, with optional frequency in ms. 
 
 ```javascript
-Inclination.start();
+Inclination.start(300); //generate events each 300 ms
 ```
 
 ### Handling Inclination Data
@@ -26,9 +26,7 @@ To handle the inclination data, set a callback function using the `onData` metho
 ```javascript
 
 Inclination.onData((data) => {
-    console.log(`Inclination X: ${data.x}`);
-    console.log(`Inclination Y: ${data.y}`);
-    console.log(`Inclination Z: ${data.z}`);
+    console.log("X: " + data.x + "; Y: " + data.y + "; Z: " + data.z);
 });
 
 ```
@@ -54,10 +52,10 @@ from inclination import Inclination
 ```
 
 ### Starting the Inclination component
-To start receiving inclination data, call the `start` method. 
+To start receiving inclination data, call the `start` method, with optional frequency in ms. 
 
 ```python
-Inclination.start()
+Inclination.start(300) #generate events each 300 ms
 ```
 
 ### Handling Inclination Data
@@ -66,9 +64,7 @@ To handle the inclination data, set a callback function using the `onData` metho
 ```python
 
 def handle_data(data):
-    print(f"Inclination X: "+ data.x)
-    print(f"Inclination Y: "+ data.y)
-    print(f"Inclination Z: "+ data.z)
+    print("X: " + str(data.x) + "; Y: " + str(data.y) + "; Z: " + str(data.z))
 
 Inclination.onData(handle_data)
 

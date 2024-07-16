@@ -14,10 +14,10 @@ import NoiseSensor from './js/noiseSensor.js';
 ```
 
 ### Starting Noise Detection
-To start detecting noise levels, call the `start` method. This starts capturing audio from the microphone.
+To start detecting noise levels, call the `start` method, with optional frequency in ms. 
 
 ```javascript
-NoiseSensor.start();
+NoiseSensor.start(300) //generate events each 300 ms
 ```
 
 ### Handling Noise Data
@@ -25,7 +25,7 @@ To handle noise data updates, set a callback function using the `onData` method.
 
 ```javascript
 NoiseSensor.onData((intensity) => {
-    console.log(`Noise intensity: ${intensity}%`);
+    console.log("Noise intensity: " + intensity);
 });
 ``` 
 
@@ -57,10 +57,10 @@ from noiseSensor import NoiseSensor
 ```
 
 ### Starting Noise Detection
-To start detecting noise levels, call the `start` method. This starts capturing audio from the microphone.
+To start detecting noise levels, call the `start` method, with optional frequency in ms. 
 
 ```python
-NoiseSensor.start()
+NoiseSensor.start(300) #generate events each 300 ms
 ```
 
 ### Handling Noise Data
@@ -68,7 +68,7 @@ To handle noise data updates, set a callback function using the `onData` method.
 
 ```python
 def handle_noise_data(intensity):
-    print(f"Noise intensity: " + intensity)
+    print("Noise intensity: " + str(intensity))
 
 NoiseSensor.onData(handle_noise_data)
 ``` 

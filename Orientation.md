@@ -14,10 +14,11 @@ import Orientation from './js/orientation.js';
 ```
 
 ### Starting the Orientation component
-To start receiving orientation data, call the start method. 
+To start receiving orientation data, call the start method, with optional frequency in ms. 
+
 
 ```javascript
-Orientation.start();
+Orientation.start(300); //generate events each 300 ms
 ```
 
 ### Handling Orientation Data
@@ -26,8 +27,7 @@ To handle the orientation data, set a callback function using the `onData` metho
 ```javascript
 
 Orientation.onData((data) => {
-    console.log(`Horizontal: ${data.horizontal}`);
-    console.log(`Vertical: ${data.vertical}`);
+    console.log("Horizontal: " + data.horizontal + "; Vertical: " + data.vertical);
 });
 
 ```
@@ -53,10 +53,10 @@ from orientation import Orientation
 ```
 
 ### Starting the Orientation component
-To start receiving orientation data, call the start method. 
+To start receiving orientation data, call the start method, with optional frequency in ms. 
 
 ```python
-Orientation.start()
+Orientation.start(300) #generate events each 300 ms
 ```
 
 ### Handling Orientation Data
@@ -65,8 +65,7 @@ To handle the orientation data, set a callback function using the `onData` metho
 ```python
 
 def handle_data(data):
-    print(f"Horizontal: " + data.horizontal)
-    print(f"Vertical: " + data.vertical)
+    print("Horizontal: " + str(data.horizontal) + "; Vertical: " + str(data.vertical))
 
 Orientation.onData(handle_data)
 

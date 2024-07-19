@@ -93,7 +93,7 @@ Set a callback function using the onData method to handle recognized speech:
 ```python
 
 def handle_recognized_data(transcript):
-    print("Recognized Speech:" + transcript)
+    print("Recognized Speech: " + transcript)
 
 VoiceRecognition.onData(handle_recognized_data)
 
@@ -124,7 +124,7 @@ VoiceRecognition.stop()
 from voiceRecognition import VoiceRecognition
 
 def handle_recognized_data(transcript):
-    print("Recognized Speech:" + transcript)
+    print("Recognized Speech: " + transcript)
 
 VoiceRecognition.onData(handle_recognized_data)
 VoiceRecognition.start('en-US')

@@ -68,7 +68,7 @@ To handle noise data updates, set a callback function using the `onData` method.
 
 ```python
 def handle_noise_data(intensity):
-    print("Noise intensity: " + str(intensity))
+    print("Noise intensity:", intensity)
 
 NoiseSensor.onData(handle_noise_data)
 ``` 

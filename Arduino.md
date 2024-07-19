@@ -60,6 +60,15 @@ Arduino.servoWrite({ pin: 5, value: 500 }); // Sets servo on pin 5 to 500 (see w
 
 ```
 
+#### Continuous Servo Write
+To set the value of a continuous servo motor connected to pin 5 or 6:
+
+```javascript
+Arduino.contServoWrite({ pin: 5, value: 500 }); // Sets servo on pin 5 to 500 (see writeMicroseconds)
+//https://www.arduino.cc/reference/en/libraries/servo/writemicroseconds/
+
+```
+
 ### Usage Example
 
 ```javascript
@@ -140,6 +149,14 @@ To set the value of a servo motor connected to pin 5 or 6:
 
 ```python
 Arduino.servoWrite({ 'pin': 5, 'value': 500 }) # Sets servo on pin 5 to 500 (see writeMicroseconds)
+# https://www.arduino.cc/reference/en/libraries/servo/writemicroseconds/
+```
+
+#### Continuous Servo Write
+To set the value of a continuous servo motor connected to pin 5 or 6:
+
+```python
+Arduino.contServoWrite({ 'pin': 5, 'value': 500 }) # Sets servo on pin 5 to 500 (see writeMicroseconds)
 # https://www.arduino.cc/reference/en/libraries/servo/writemicroseconds/
 ```
 

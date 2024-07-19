@@ -90,11 +90,11 @@ To handle GPS data updates, set a callback function using the onData method. Thi
 ```python
 
 def handle_gps_data(data):
-    print(f"Latitude: " + str(data.latitude))
-    print(f"Longitude: " + str(data.longitude))
-    print(f"Speed: " + str(data.speed))
-    print(f"Accuracy: " + str(data.accuracy))
-    print(f"Altitude: " + str(data.altitude))
+    print("Latitude:", data.latitude)
+    print("Longitude:", data.longitude)
+    print("Speed:", data.speed)
+    print("Accuracy:", data.accuracy)
+    print("Altitude:", data.altitude)
 
 GPS.onData(handle_gps_data)
 
@@ -114,8 +114,8 @@ GPS.stop()
 from gps import GPS
 
 def handle_gps_data(data):
-    print(f"Latitude: " + str(data.latitude))
-    print(f"Longitude: " + str(data.longitude))
+    print("Latitude:", data.latitude)
+    print("Longitude:", data.longitude)
 
 GPS.onData(handle_gps_data)
 GPS.start()

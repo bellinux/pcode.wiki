@@ -84,7 +84,7 @@ To handle the brightness data, set a callback function using the onData method. 
 
 ```python
 def handle_brightness(brightness):
-    print("brightness: "+ str(brightness))
+    print("brightness:", brightness)
 
 LightSensor.onData(handle_brightness)
 

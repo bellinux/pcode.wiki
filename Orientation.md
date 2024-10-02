@@ -27,7 +27,7 @@ To handle the orientation data, set a callback function using the `onData` metho
 ```javascript
 
 Orientation.onData((data) => {
-    console.log("Horizontal: " + data.horizontal + "; Vertical: " + data.vertical);
+    console.log("Horizontal: " + data.horizontal + "; Vertical: " + data.vertical + "HorizontalContinuous: " + data.horizontalContinuous + "; VerticalContinuous: " + data.verticalContinuous);
 });
 
 ```
@@ -65,7 +65,7 @@ To handle the orientation data, set a callback function using the `onData` metho
 ```python
 
 def handle_data(data):
-    print("Horizontal:", data.horizontal, "Vertical:", data.vertical)
+    print("Horizontal:", data.horizontal, "Vertical:", data.vertical, "HorizontalContinuous:", data.horizontalContinuous, "VerticalContinuous:", data.verticalContinuous)
 
 Orientation.onData(handle_data)
 

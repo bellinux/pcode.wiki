@@ -1,0 +1,79 @@
+The Aruco component facilitates the detection of ArUco markers using the webcam. It captures webcam video, identifies ArUco markers, and provides updated data on detected markers (size, position). Users can set callback functions to receive updates on markers and manage the preview display.
+
+- [JavaScript](#javascript)
+- [Python](#python)
+
+## JavaScript
+
+### Import the Component
+
+To use the Aruco component, include it in your project:
+
+```javascript
+import Aruco from './js/aruco.js';
+
+```
+
+### Starting Marker Detection
+To start detecting ArUco markers, call the start method, specifying an optional frequency in milliseconds.
+
+```javascript
+Aruco.start(200); // generates events every 200 ms
+
+```
+
+### Handling Marker Data
+To handle marker data, set a callback function using the onData method. This function will be called with marker data whenever there are updates.
+
+```javascript
+Aruco.onData((data) => {
+    console.log("Marker Data: ", data);
+});
+
+```
+
+
+### Showing Marker Preview
+To enable the display of detected markers on the canvas, call the showPreview method, specifying the dimensions and position of the canvas.
+
+```javascript
+Aruco.showPreview({ top: 50, left: 50, width: 640, height: 480 });
+
+
+```
+
+### Hiding Marker Preview
+To hide the marker preview canvas, use the hidePreview method.
+
+```javascript
+Aruco.hidePreview();
+
+
+```
+
+### Data Structure
+When receiving marker data, the structure is as follows:
+
+```javascript
+{
+    "markerId": {
+        "position": { "x": number, "y": number },
+        "size": number
+    },
+    ...
+}
+
+
+
+```
+
+Where:
+
+* markerId is the ID of the detected marker.
+* position contains the x and y coordinates of the marker's center.
+* size is the area of the marker.
+
+
+## Python
+
+Not available (for now).

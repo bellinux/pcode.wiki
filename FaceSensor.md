@@ -57,7 +57,7 @@ FaceSensor.flip(true); // set to true to enable flipping
 
 More information:
 
-(Mediapipe Face Landmark)[https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/web_js]
+[Mediapipe Face Landmark](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/web_js)
 https://storage.googleapis.com/mediapipe-assets/documentation/mediapipe_face_landmark_fullsize.png
 
 

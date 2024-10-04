@@ -24,3 +24,7 @@
 - [Haptic](Haptic)
 - [Text](Text)
 - [Aruco](Aruco)
+- [Hand Sensor](HandSensor)
+- [Body Sensor](BodySensor)
+- [Face Sensor](FaceSensor)
+- [Audio Classifier](AudioClassifier)

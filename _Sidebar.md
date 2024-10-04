@@ -23,3 +23,4 @@
 - [Arduino](Arduino)
 - [Haptic](Haptic)
 - [Text](Text)
+- [Aruco](Aruco)

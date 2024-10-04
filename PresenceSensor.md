@@ -44,6 +44,28 @@ The similarity value ranges from 0 to 1, where:
 - A value close to 1 (similarity > 0.8) indicates that no presence is detected.
 - A value far from 1 (similarity < 0.8) suggests that something is in the field of vision of the camera.
 
+
+
+
+### Showing Video Preview
+To enable the display of the video stream, call the showPreview method, specifying the dimensions and position of the canvas.
+
+```javascript
+PresenceSensor.showPreview({ top: 50, left: 50, width: 640, height: 480 });
+
+
+```
+
+### Hiding Video Preview
+To hide the video preview, use the hidePreview method.
+
+```javascript
+PresenceSensor.hidePreview();
+
+
+```
+
+
 ## Python
 
 ### Import the Component
@@ -84,3 +106,27 @@ The similarity value ranges from 0 to 1, where:
 
 - A value close to 1 (similarity > 0.8) indicates that no presence is detected.
 - A value far from 1 (similarity < 0.8) suggests that something is in the field of vision of the camera.
+
+### Showing Video Preview
+To enable the display of the video stream, call the showPreview method, specifying the dimensions and position of the canvas.
+
+```python
+PresenceSensor.showPreview({
+    "top": 5,
+    "left": 5,
+    "width": 640,
+    "height": 480
+})
+
+
+```
+
+### Hiding Video Preview
+To hide the video preview, use the hidePreview method.
+
+```python
+PresenceSensor.hidePreview()
+
+
+```
+

@@ -82,4 +82,26 @@ def handle_data(data):
 
 CameraMovement.onData(handle_data)
 ```
+### Showing Video Preview
+To enable the display of the video stream, call the showPreview method, specifying the dimensions and position of the canvas.
+
+```python
+CameraMovement.showPreview({
+    "top": 5,
+    "left": 5,
+    "width": 640,
+    "height": 480
+})
+
+
+```
+
+### Hiding Video Preview
+To hide the video preview, use the hidePreview method.
+
+```python
+CameraMovement.hidePreview()
+
+
+```
 

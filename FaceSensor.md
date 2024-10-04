@@ -10,7 +10,7 @@ The FaceSensor component facilitates the detection of faces using the webcam. It
 To use the FaceSensor component, include it in your project:
 
 ```javascript
-import FaceSensor from './js/facesensor.js';
+import FaceSensor from './js/faceSensor.js';
 ```
 
 ### Starting Face Detection

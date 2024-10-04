@@ -57,8 +57,7 @@ HandSensor.flip(true); // set to true to enable flipping
 
 More information:
 
-- [Mediapipe Hand Landmark](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/web_js)
-- [Mediapipe Gesture Recognizer](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer/web_js)
+- [Mediapipe Hand Landmark and Gesture Recognizer](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer)
 - [Landmark details](https://ai.google.dev/static/edge/mediapipe/images/solutions/hand-landmarks.png)
 
 

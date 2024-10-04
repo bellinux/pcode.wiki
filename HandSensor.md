@@ -22,7 +22,7 @@ HandSensor.start(200); // generates events every 200 ms
 ```
 
 ### Handling Hand Data
-To handle hand data, set a callback function using the onData method. This function will be called with face data whenever there are updates.
+To handle hand data, set a callback function using the onData method. This function will be called with hand data whenever there are updates.
 
 ```javascript
 HandSensor.onData((data) => {

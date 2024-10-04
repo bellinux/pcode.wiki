@@ -32,6 +32,27 @@ CameraMovement.onData((data) => {
 
 
 
+### Showing Video Preview
+To enable the display of the video stream, call the showPreview method, specifying the dimensions and position of the canvas.
+
+```javascript
+CameraMovement.showPreview({ top: 50, left: 50, width: 640, height: 480 });
+
+
+```
+
+### Hiding Video Preview
+To hide the video preview, use the hidePreview method.
+
+```javascript
+CameraMovement.hidePreview();
+
+
+```
+
+
+
+
 
 
 

@@ -18,29 +18,8 @@ Each project in Protobject Code consists of multiple source files, each correspo
 
 Devices can send and receive messages from each other using the [Protobject Communication API](Protobject-Communication-API). This facilitates seamless communication and interaction between different components of your interactive application.
 
-## Available Components
+Available components are displayed in the right sidebar.
 
-- [Button](Button)
-- [Lamp](Lamp)
-- [Acceleration](Acceleration)
-- [Inclination](Inclination)
-- [Camera Movement](CameraMovement)
-- [Noise Sensor](NoiseSensor)
-- [Sound Player](SoundPlayer)
-- [Switch](Switch)
-- [Knob](Knob)
-- [Orientation](Orientation)
-- [Presence Sensor](PresenceSensor)
-- [Light Sensor](LightSensor)
-- [Note Player](NotePlayer)
-- [Text To Speech](TextToSpeech)
-- [GPS](GPS)
-- [Voice Recognition](VoiceRecognition)
-- [Arduino](Arduino)
-- [Haptic](Haptic)
-- [Text](Text)
-
-Each link will take you to a page with detailed information about the component, including how to use it in your projects.
 
 ## Example Usage
 

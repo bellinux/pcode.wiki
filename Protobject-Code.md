@@ -18,7 +18,8 @@ Each project in Protobject Code consists of multiple source files, each correspo
 
 Devices can send and receive messages from each other using the [Protobject Communication API](Protobject-Communication-API). This facilitates seamless communication and interaction between different components of your interactive application.
 
-Available components are displayed in the right sidebar.
+## Available components
+Components are displayed in the right sidebar.
 
 
 ## Example Usage

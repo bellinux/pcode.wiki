@@ -26,7 +26,7 @@ To handle audio classification data, set a callback function using the onData me
 
 ```javascript
 AudioClassifier.onData((data) => {
-    devtools.log("Audio Data: ", data); // Open the browser's developer tools to view the logs.
+    console.log("Audio Event Data: ", data); 
 });
 
 ```

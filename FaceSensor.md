@@ -26,7 +26,7 @@ To handle face data, set a callback function using the onData method. This funct
 
 ```javascript
 FaceSensor.onData((data) => {
-    devtools.log("Face Data: ", data); // Open the browser's developer tools to view the logs.
+    console.log("Face Data: ", data); 
 });
 ```
 

@@ -26,7 +26,7 @@ To handle hand data, set a callback function using the onData method. This funct
 
 ```javascript
 HandSensor.onData((data) => {
-    console.log("Hand Data: ", data); // Open the browser's developer tools to view the logs.
+    console.log("Hand Data: ", data);
 });
 ```
 

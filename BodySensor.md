@@ -27,7 +27,7 @@ To handle body data, set a callback function using the onData method. This funct
 
 ```javascript
 BodySensor.onData((data) => {
-    devtools.log("Body Data: ", data); // Open the browser's developer tools to view the logs.
+    console.log("Body Data: ", data);
 });
 ```
 

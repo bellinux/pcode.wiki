@@ -17,7 +17,7 @@ import HandSensor from './js/handSensor.js';
 To begin detecting hands, use the start method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```javascript
-HandSensor.start(200, 0); // // Detects hands every 200 ms using camera ID 0
+HandSensor.start(200, 0); // Detects hands every 200 ms using camera ID 0
 
 ```
 

@@ -16,7 +16,7 @@ import PresenceSensor from './js/presenceSensor.js';
 
 ### Setting Baseline and Starting Monitoring
 
-Initialize the `PresenceSensor` component and set the baseline for presence monitoring.
+Initialize the `PresenceSensor` component and set the baseline for presence monitoring. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```javascript
 PresenceSensor.setBaselineAndStartMonitoring(200, 0); //200 is the frequency of detection; 0 is the webcam id

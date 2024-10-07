@@ -38,6 +38,7 @@ To enable the display of detected faces on a canvas, you can add a method to han
 FaceSensor.showPreview({ top: 50, left: 50, width: 640, height: 480 });
 
 ```
+The preview shows two yellow rectangles at the positions (0.1, 0.1) to (0.9, 0.9) and (0.2, 0.2) to (0.8, 0.8), which can be used to calibrate the video coordinates to real-world objects.
 
 ### Hiding Face Preview
 To hide the face preview canvas, you can use a method to do so. For example:

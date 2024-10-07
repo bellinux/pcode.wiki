@@ -18,7 +18,7 @@ import Aruco from './js/aruco.js';
 To start detecting ArUco markers, call the start method, specifying an optional frequency in milliseconds.
 
 ```javascript
-Aruco.start(200); // generates events every 200 ms
+Aruco.start(200, 0); // generates events every 200 ms; 0 is the webcam id
 
 ```
 

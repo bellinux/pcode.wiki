@@ -14,10 +14,10 @@ import FaceSensor from './js/faceSensor.js';
 ```
 
 ### Starting Face Detection
-To start detecting faces, call the start method, specifying an optional frequency in milliseconds.
+To begin detecting Faces, use the start method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```javascript
-FaceSensor.start(200); // generates events every 200 ms
+FaceSensor.start(200, 0); // // Detects faces every 200 ms using camera ID 0
 
 ```
 

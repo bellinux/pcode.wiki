@@ -15,7 +15,7 @@ import Aruco from './js/aruco.js';
 ```
 
 ### Starting Marker Detection
-To start detecting ArUco markers, call the start method, specifying an optional frequency in milliseconds.
+To start detecting ArUco markers, call the start method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```javascript
 Aruco.start(200, 0); // generates events every 200 ms; 0 is the webcam id

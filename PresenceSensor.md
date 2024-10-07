@@ -78,10 +78,10 @@ from presenceSensor import PresenceSensor
 
 ### Setting Baseline and Starting Monitoring
 
-Initialize the `PresenceSensor` component and set the baseline for presence monitoring.
+Initialize the `PresenceSensor` component and set the baseline for presence monitoring. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```python
-PresenceSensor.setBaselineAndStartMonitoring(200) #200 is the frequency of detection
+PresenceSensor.setBaselineAndStartMonitoring(200) #200 is the frequency of detection; 0 is the webcam id
 ```
 
 ### Setting New Baseline

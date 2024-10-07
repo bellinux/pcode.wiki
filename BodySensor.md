@@ -15,10 +15,10 @@ import BodySensor from './js/bodySensor.js';
 ```
 
 ### Starting Body Detection
-To begin detecting body, use the start method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
+To begin detecting bodies , use the start method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```javascript
-BodySensor.start(200, 0); // // Detects hands every 200 ms using camera ID 0
+BodySensor.start(200, 0); // // Detects bodies every 200 ms using camera ID 0
 
 ```
 

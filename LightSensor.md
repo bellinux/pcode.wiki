@@ -18,7 +18,6 @@ To start monitoring brightness, use the start method. You can specify an optiona
 ```javascript
 LightSensor.start(200); // Starts with a refresh frequency of 200 ms using camera ID 0
 ```
-You can optionally specify the refresh frequency in milliseconds.
 
 
 ### Setting Exposure
@@ -81,12 +80,11 @@ from lightSensor import LightSensor
 ```
 
 ### Starting the LightSensor
-To start monitoring brightness using the camera:
+To start monitoring brightness, use the start method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```python
-LightSensor.start(200) # Starts with a refresh frequency of 200 milliseconds
+LightSensor.start(200) # Starts with a refresh frequency of 200 milliseconds using camera ID 0
 ```
-You can optionally specify the refresh frequency in milliseconds.
 
 
 ### Setting Exposure

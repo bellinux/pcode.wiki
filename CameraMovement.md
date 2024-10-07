@@ -14,10 +14,10 @@ import CameraMovement from './js/cameraMovement.js';
 ```
 
 ### Starting Camera Movement Detection
-To start detecting camera movements and calculating optical flow, call the `start` method, with optional frequency in ms. 
+To start detecting camera movements and calculating optical flow, call the `start` method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```javascript
-CameraMovement.start(300); //generate events each 300 ms
+CameraMovement.start(300); //generate events each 300 ms; 0 is the webcam id
 ```
 
 ### Handling Motion Data
@@ -67,10 +67,10 @@ from cameraMovement import CameraMovement
 ```
 
 ### Starting Camera Movement Detection
-To start detecting camera movements and calculating optical flow, call the `start` method, with optional frequency in ms. 
+To start detecting camera movements and calculating optical flow, call the `start` method. You can specify an optional frequency (in milliseconds) and an optional camera ID.
 
 ```python
-CameraMovement.start(300) #generate events each 300 ms
+CameraMovement.start(300) #generate events each 300 ms; 0 is the webcam id
 ```
 
 ### Handling Motion Data

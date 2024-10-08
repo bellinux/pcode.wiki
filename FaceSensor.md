@@ -3,6 +3,8 @@ The FaceSensor component facilitates the detection of faces using the webcam. It
 - [JavaScript](#javascript)
 - [Python](#python)
 
+<mark>*Notice: For the best development experience when working with video streams, it is recommended to design for horizontal (landscape) orientation on mobile devices. Working in vertical (portrait) orientation may result in distortion or stretching of the video display.*</mark>
+
 ## JavaScript
 
 ### Import the Component

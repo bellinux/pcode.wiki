@@ -3,7 +3,7 @@ The HandSensor component facilitates the detection of hands using the webcam. It
 - [JavaScript](#javascript)
 - [Python](#python)
 
-Notice: For the best development experience when working with video streams, it is recommended to design for horizontal (landscape) orientation on mobile devices. Working in vertical (portrait) orientation may result in distortion or stretching of the video display.
+<mark>Notice: For the best development experience when working with video streams, it is recommended to design for horizontal (landscape) orientation on mobile devices. Working in vertical (portrait) orientation may result in distortion or stretching of the video display.</mark>
 
 ## JavaScript
 
